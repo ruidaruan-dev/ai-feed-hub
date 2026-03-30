@@ -1,0 +1,186 @@
+{
+  "date": "2026-03-29",
+  "itemCount": 8,
+  "items": [
+    {
+      "source": "github",
+      "sourceId": "gh-dify-releases",
+      "url": "https://github.com/langgenius/dify/releases",
+      "title": "langgenius/dify: LLM app development platform with workflow orchestration updates",
+      "author": "langgenius",
+      "publishedAt": "2026-03-29T14:41:18.013Z",
+      "summary": {
+        "en": "Dify releases updates to its LLM application development platform, featuring improved workflow orchestration, RAG pipeline enhancements, and new agent capabilities.",
+        "zh": "Dify 发布了其 LLM 应用开发平台的更新，包括改进的工作流编排、RAG 管道增强和新的智能体功能。"
+      },
+      "topics": [
+        "ai-agent",
+        "open-source",
+        "rag"
+      ],
+      "metadata": {
+        "type": "release",
+        "repo": "langgenius/dify",
+        "stars": 55000
+      },
+      "id": "f9af724cbcd5",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    },
+    {
+      "source": "youtube",
+      "sourceId": "yt-fireship-channel",
+      "url": "https://www.youtube.com/@Fireship",
+      "title": "Fireship: Building an Autonomous AI Coding Agent in 100 Lines of Code",
+      "author": "Fireship",
+      "publishedAt": "2026-03-29T13:41:18.012Z",
+      "thumbnailUrl": "https://yt3.googleusercontent.com/ytc/AIdro_lGRc-05M2OoE1rFDhisd8kbXUhpFIiRVmO7AN2Wgs5Qg=s176-c-k-c0x00ffffff-no-rj",
+      "summary": {
+        "en": "Fireship demonstrates how to build an autonomous coding agent using the latest LLM APIs, showing practical full-stack development with minimal human intervention.",
+        "zh": "Fireship 演示了如何使用最新的 LLM API 构建自主编程智能体，展示了在最少人工干预下的全栈开发实践。"
+      },
+      "topics": [
+        "ai-agent",
+        "coding"
+      ],
+      "metadata": {
+        "channelId": "UCsBjURrPoezykLs9EqgamOA",
+        "priority": "normal"
+      },
+      "id": "00e2027281cf",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    },
+    {
+      "source": "twitter",
+      "sourceId": "tw-jimfan-profile",
+      "url": "https://x.com/DrJimFan",
+      "title": "Jim Fan presents breakthrough results in sim-to-real transfer for robotics foundation models at NVIDIA.",
+      "author": "Jim Fan",
+      "publishedAt": "2026-03-29T12:41:18.012Z",
+      "summary": {
+        "en": "Jim Fan shares results from NVIDIA's robotics research demonstrating that foundation models can achieve reliable zero-shot transfer from simulation to real-world robots.",
+        "zh": "Jim Fan 分享了 NVIDIA 机器人研究的成果，展示了基础模型能够实现从仿真到真实机器人的可靠零样本迁移。"
+      },
+      "topics": [
+        "robotics",
+        "research"
+      ],
+      "metadata": {
+        "handle": "DrJimFan",
+        "priority": "high"
+      },
+      "id": "eca4aff77920",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    },
+    {
+      "source": "podcast",
+      "sourceId": "pod-latentspace",
+      "url": "https://www.latent.space/podcast",
+      "title": "Latent Space Podcast: The State of AI Agents in Production",
+      "author": "Latent Space",
+      "publishedAt": "2026-03-29T10:41:18.012Z",
+      "summary": {
+        "en": "Latent Space hosts discuss the current state of AI agents in production environments, covering common failure modes, evaluation strategies, and emerging best practices.",
+        "zh": "Latent Space 主持人讨论了 AI 智能体在生产环境中的现状，涵盖常见失败模式、评估策略和新兴最佳实践。"
+      },
+      "topics": [
+        "ai-agent",
+        "coding"
+      ],
+      "metadata": {
+        "duration": "1:45:00",
+        "priority": "high"
+      },
+      "id": "f16b77f3e2f7",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    },
+    {
+      "source": "twitter",
+      "sourceId": "tw-sama-profile",
+      "url": "https://x.com/sama",
+      "title": "Sam Altman shares thoughts on the future of AI development and upcoming OpenAI product announcements.",
+      "author": "Sam Altman",
+      "publishedAt": "2026-03-29T09:41:18.012Z",
+      "summary": {
+        "en": "Sam Altman discusses OpenAI's development roadmap, hinting at new emergent capabilities and upcoming announcements at the developer conference.",
+        "zh": "Sam Altman 讨论了 OpenAI 的开发路线图，暗示了新的涌现能力以及即将在开发者大会上的发布。"
+      },
+      "topics": [
+        "llm",
+        "product-launch"
+      ],
+      "metadata": {
+        "handle": "sama",
+        "priority": "high"
+      },
+      "id": "ba6fbda74fbe",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    },
+    {
+      "source": "youtube",
+      "sourceId": "yt-yannic-channel",
+      "url": "https://www.youtube.com/@YannicKilcher",
+      "title": "Yannic Kilcher: Paper Review - New Architecture Challenging Transformer Dominance",
+      "author": "Yannic Kilcher",
+      "publishedAt": "2026-03-29T08:41:18.012Z",
+      "thumbnailUrl": "https://yt3.googleusercontent.com/UFUMjSoLKuaFl34NUfC4gMsYnEcGgRMdPWGl_bPbGOCJ2SFAT5Kg5CW7P-oqUz-2d6T4lB_CYQ=s176-c-k-c0x00ffffff-no-rj",
+      "summary": {
+        "en": "Yannic Kilcher reviews a paper proposing a new architecture with linear complexity that could challenge transformer dominance, enabling much longer context windows.",
+        "zh": "Yannic Kilcher 深入解读了一篇提出线性复杂度新架构的论文，该架构有望挑战 Transformer 的主导地位。"
+      },
+      "topics": [
+        "research"
+      ],
+      "metadata": {
+        "channelId": "UCZHmQk67mSJgfCCTn7xBfew",
+        "priority": "high"
+      },
+      "id": "2da3845c5152",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    },
+    {
+      "source": "twitter",
+      "sourceId": "tw-swyx-profile",
+      "url": "https://x.com/swyx",
+      "title": "swyx publishes updated AI Engineering landscape for 2026, highlighting the convergence of RAG, Agents, and Evals as core stack.",
+      "author": "swyx",
+      "publishedAt": "2026-03-29T06:41:18.012Z",
+      "summary": {
+        "en": "swyx observes that the AI engineering stack is stabilizing around RAG, agents, and evaluations as core components, sharing an updated 2026 landscape map.",
+        "zh": "swyx 观察到 AI 工程技术栈正在围绕 RAG、智能体和评估这三个核心组件趋于稳定，并分享了 2026 年的更新版全景图。"
+      },
+      "topics": [
+        "ai-agent",
+        "rag"
+      ],
+      "metadata": {
+        "handle": "swyx",
+        "priority": "normal"
+      },
+      "id": "bff2fabd7142",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    },
+    {
+      "source": "github",
+      "sourceId": "gh-vllm-releases",
+      "url": "https://github.com/vllm-project/vllm/releases",
+      "title": "vllm-project/vllm: Speculative decoding and multi-node inference support",
+      "author": "vllm-project",
+      "publishedAt": "2026-03-29T05:41:18.013Z",
+      "summary": {
+        "en": "vLLM introduces speculative decoding for higher throughput and multi-node inference support for running models across distributed GPU clusters.",
+        "zh": "vLLM 引入了投机解码技术以提高吞吐量，并支持多节点推理以在分布式 GPU 集群上运行模型。"
+      },
+      "topics": [
+        "inference",
+        "open-source"
+      ],
+      "metadata": {
+        "type": "release",
+        "repo": "vllm-project/vllm",
+        "stars": 42000
+      },
+      "id": "6bd319a413ab",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    }
+  ]
+}

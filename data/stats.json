@@ -1,0 +1,92 @@
+{
+  "totalItems": 19,
+  "totalDays": 3,
+  "sourceCounts": {
+    "twitter": 6,
+    "youtube": 5,
+    "podcast": 3,
+    "github": 5
+  },
+  "topTopics": [
+    {
+      "topic": "ai-agent",
+      "count": 6
+    },
+    {
+      "topic": "research",
+      "count": 6
+    },
+    {
+      "topic": "open-source",
+      "count": 5
+    },
+    {
+      "topic": "llm",
+      "count": 4
+    },
+    {
+      "topic": "training",
+      "count": 3
+    },
+    {
+      "topic": "computer-vision",
+      "count": 2
+    },
+    {
+      "topic": "inference",
+      "count": 2
+    },
+    {
+      "topic": "rag",
+      "count": 2
+    },
+    {
+      "topic": "coding",
+      "count": 2
+    },
+    {
+      "topic": "product-launch",
+      "count": 2
+    },
+    {
+      "topic": "deep-learning",
+      "count": 1
+    },
+    {
+      "topic": "startup",
+      "count": 1
+    },
+    {
+      "topic": "robotics",
+      "count": 1
+    },
+    {
+      "topic": "multimodal",
+      "count": 1
+    }
+  ],
+  "dailyVolume": [
+    {
+      "date": "2026-03-28",
+      "twitter": 0,
+      "youtube": 1,
+      "podcast": 1,
+      "github": 1
+    },
+    {
+      "date": "2026-03-29",
+      "twitter": 3,
+      "youtube": 2,
+      "podcast": 1,
+      "github": 2
+    },
+    {
+      "date": "2026-03-30",
+      "twitter": 3,
+      "youtube": 2,
+      "podcast": 1,
+      "github": 2
+    }
+  ],
+  "lastUpdated": "2026-03-30T14:41:18.021Z"
+}

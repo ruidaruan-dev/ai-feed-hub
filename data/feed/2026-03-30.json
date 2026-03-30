@@ -1,0 +1,186 @@
+{
+  "date": "2026-03-30",
+  "itemCount": 8,
+  "items": [
+    {
+      "source": "github",
+      "sourceId": "gh-langchain-releases",
+      "url": "https://github.com/langchain-ai/langchain/releases",
+      "title": "langchain-ai/langchain: Latest release with native async support and simplified API",
+      "author": "langchain-ai",
+      "publishedAt": "2026-03-30T12:41:18.013Z",
+      "summary": {
+        "en": "LangChain's latest release introduces native async support, improved memory management, and a simplified API surface with documented migration guide.",
+        "zh": "LangChain 最新版本引入了原生异步支持、改进的内存管理和简化的 API 接口，并附带了迁移指南。"
+      },
+      "topics": [
+        "open-source",
+        "ai-agent"
+      ],
+      "metadata": {
+        "type": "release",
+        "repo": "langchain-ai/langchain",
+        "stars": 95000
+      },
+      "id": "523e4247ce75",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    },
+    {
+      "source": "twitter",
+      "sourceId": "tw-karpathy-profile",
+      "url": "https://x.com/karpathy",
+      "title": "Andrej Karpathy shares insights on building LLMs from scratch and the importance of data quality in AI training pipelines.",
+      "author": "Andrej Karpathy",
+      "publishedAt": "2026-03-30T11:41:18.012Z",
+      "summary": {
+        "en": "Andrej Karpathy discusses the fundamentals of building large language models, emphasizing that neural network architectures are simple but data quality and scale are the real differentiators.",
+        "zh": "Andrej Karpathy 讨论了构建大语言模型的基础知识，强调神经网络架构本质上很简单，数据质量和规模才是真正的差异化因素。"
+      },
+      "topics": [
+        "llm",
+        "training",
+        "deep-learning"
+      ],
+      "metadata": {
+        "handle": "karpathy",
+        "priority": "high"
+      },
+      "id": "468e73eb49f5",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    },
+    {
+      "source": "youtube",
+      "sourceId": "yt-twomin-channel",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "title": "Two Minute Papers: Latest AI Research Breakthroughs in Neural Rendering",
+      "author": "Two Minute Papers",
+      "publishedAt": "2026-03-30T10:41:18.012Z",
+      "thumbnailUrl": "https://yt3.googleusercontent.com/ytc/AIdro_kMBGLOEv_U6U1JHxktfhGSMz_mCs22tiVgpjTKJcFxBA=s176-c-k-c0x00ffffff-no-rj",
+      "summary": {
+        "en": "Two Minute Papers covers the latest breakthroughs in neural rendering that enable real-time photorealistic scene generation, with implications for game development and VFX.",
+        "zh": "Two Minute Papers 介绍了神经渲染领域的最新突破，能够实时生成逼真场景，对游戏开发和视觉特效行业有深远影响。"
+      },
+      "topics": [
+        "computer-vision",
+        "research"
+      ],
+      "metadata": {
+        "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+        "priority": "high"
+      },
+      "id": "21ff7c201080",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    },
+    {
+      "source": "twitter",
+      "sourceId": "tw-ylecun-profile",
+      "url": "https://x.com/ylecun",
+      "title": "Yann LeCun argues that self-supervised learning is the key to achieving human-level AI, sharing latest research results from Meta AI.",
+      "author": "Yann LeCun",
+      "publishedAt": "2026-03-30T08:41:18.012Z",
+      "summary": {
+        "en": "Yann LeCun advocates for self-supervised learning as the path to human-level AI, with Meta AI's latest research showing significant improvements on vision benchmarks.",
+        "zh": "Yann LeCun 倡导自监督学习作为通向人类级别 AI 的路径，Meta AI 的最新研究在视觉基准测试上显示出显著改进。"
+      },
+      "topics": [
+        "research",
+        "computer-vision"
+      ],
+      "metadata": {
+        "handle": "ylecun",
+        "priority": "high"
+      },
+      "id": "edd85cd1eafd",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    },
+    {
+      "source": "github",
+      "sourceId": "gh-ollama-releases",
+      "url": "https://github.com/ollama/ollama/releases",
+      "title": "ollama/ollama: New release with vision model support and faster inference",
+      "author": "ollama",
+      "publishedAt": "2026-03-30T07:41:18.013Z",
+      "summary": {
+        "en": "Ollama's latest release adds native vision model support and achieves significant inference speed improvements through optimized CUDA kernels.",
+        "zh": "Ollama 最新版本新增了原生视觉模型支持，并通过优化 CUDA 内核实现了显著的推理速度提升。"
+      },
+      "topics": [
+        "inference",
+        "open-source"
+      ],
+      "metadata": {
+        "type": "release",
+        "repo": "ollama/ollama",
+        "stars": 120000
+      },
+      "id": "b8ad59804f9d",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    },
+    {
+      "source": "youtube",
+      "sourceId": "yt-aiexplained-channel",
+      "url": "https://www.youtube.com/@AiExplained-official",
+      "title": "AI Explained: Deep Dive into the Latest Large Language Model Benchmarks",
+      "author": "AI Explained",
+      "publishedAt": "2026-03-30T06:41:18.012Z",
+      "thumbnailUrl": "https://yt3.googleusercontent.com/H8JJmGR2MBxFHchEeyA-1MeNPGk2MpNzRsJZ0h7kIaYqgb6VB-9dnHYMFmVjXCnEz3WHUcfpQ=s176-c-k-c0x00ffffff-no-rj",
+      "summary": {
+        "en": "AI Explained provides a comprehensive analysis of the latest LLM benchmark results, explaining what the improvements actually mean for real-world applications.",
+        "zh": "AI Explained 对最新的 LLM 基准测试结果进行了全面分析，解读了这些改进对实际应用的真正意义。"
+      },
+      "topics": [
+        "llm",
+        "research"
+      ],
+      "metadata": {
+        "channelId": "UCnOL2j2mU1O6XfHb6yCfMhg",
+        "priority": "high"
+      },
+      "id": "c2c1e69a1d36",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    },
+    {
+      "source": "twitter",
+      "sourceId": "tw-andrewng-profile",
+      "url": "https://x.com/AndrewYNg",
+      "title": "Andrew Ng discusses the growing importance of AI agents in healthcare and announces new AI Fund investments in the space.",
+      "author": "Andrew Ng",
+      "publishedAt": "2026-03-30T05:41:18.012Z",
+      "summary": {
+        "en": "Andrew Ng highlights how AI agents are transforming healthcare faster than expected and shares news about AI Fund's latest investments in medical AI startups.",
+        "zh": "Andrew Ng 强调 AI 智能体正在以超出预期的速度变革医疗领域，并分享了 AI Fund 对医疗 AI 初创公司的最新投资消息。"
+      },
+      "topics": [
+        "ai-agent",
+        "startup"
+      ],
+      "metadata": {
+        "handle": "AndrewYNg",
+        "priority": "high"
+      },
+      "id": "820e6d1c73b8",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    },
+    {
+      "source": "podcast",
+      "sourceId": "pod-lexfridman",
+      "url": "https://lexfridman.com/podcast/",
+      "title": "Lex Fridman Podcast - Deep conversations on AI, consciousness, and the future of intelligence",
+      "author": "Lex Fridman Podcast",
+      "publishedAt": "2026-03-30T04:41:18.012Z",
+      "summary": {
+        "en": "Lex Fridman's latest episode features a deep conversation about the future trajectory of artificial intelligence, alignment research, and the path to safe superintelligence.",
+        "zh": "Lex Fridman 最新一期播客进行了关于人工智能未来方向、对齐研究以及通向安全超级智能之路的深入对话。"
+      },
+      "topics": [
+        "research"
+      ],
+      "metadata": {
+        "duration": "3:15:00",
+        "priority": "high"
+      },
+      "id": "1320911e5b60",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    }
+  ]
+}

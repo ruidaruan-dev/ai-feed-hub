@@ -1,0 +1,74 @@
+{
+  "date": "2026-03-28",
+  "itemCount": 3,
+  "items": [
+    {
+      "source": "podcast",
+      "sourceId": "pod-practicalai",
+      "url": "https://changelog.com/practicalai",
+      "title": "Practical AI: Fine-tuning LLMs for Enterprise - Real-World Lessons",
+      "author": "Practical AI",
+      "publishedAt": "2026-03-28T12:41:18.013Z",
+      "summary": {
+        "en": "The Practical AI team discusses real-world lessons from fine-tuning LLMs for enterprise use cases, including data preparation, evaluation metrics, and cost optimization.",
+        "zh": "Practical AI 团队讨论了为企业场景微调 LLM 的实战经验，包括数据准备、评估指标和成本优化策略。"
+      },
+      "topics": [
+        "llm",
+        "training"
+      ],
+      "metadata": {
+        "duration": "1:20:00",
+        "priority": "normal"
+      },
+      "id": "45c48b0b0def",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    },
+    {
+      "source": "youtube",
+      "sourceId": "yt-berman-channel",
+      "url": "https://www.youtube.com/@MatthewBerman",
+      "title": "Matthew Berman: Top AI Tools and Apps Review for 2026",
+      "author": "Matthew Berman",
+      "publishedAt": "2026-03-28T11:41:18.012Z",
+      "thumbnailUrl": "https://yt3.googleusercontent.com/IdpCMZbOXwGNjcwQh5kYMqlJ-kgfFHpVmhRTVMih5n7Dv3TUmRqGnYSp9JasnKxlChSqtL1p=s176-c-k-c0x00ffffff-no-rj",
+      "summary": {
+        "en": "Matthew Berman reviews the top AI-powered productivity tools of 2026, comparing their capabilities and pricing for developers and content creators.",
+        "zh": "Matthew Berman 评测了 2026 年最佳 AI 生产力工具，比较了它们面向开发者和内容创作者的功能和定价。"
+      },
+      "topics": [
+        "product-launch"
+      ],
+      "metadata": {
+        "channelId": "UCWN3xxRkmTPphYm3Efxe0OQ",
+        "priority": "high"
+      },
+      "id": "bb5ebae82b77",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    },
+    {
+      "source": "github",
+      "sourceId": "gh-transformers-releases",
+      "url": "https://github.com/huggingface/transformers/releases",
+      "title": "huggingface/transformers: New model architectures and training optimizations",
+      "author": "huggingface",
+      "publishedAt": "2026-03-28T09:41:18.013Z",
+      "summary": {
+        "en": "Hugging Face Transformers adds support for the latest model architectures with training optimizations and expanded multimodal capabilities.",
+        "zh": "Hugging Face Transformers 新增了对最新模型架构的支持，提供了训练优化和扩展的多模态能力。"
+      },
+      "topics": [
+        "open-source",
+        "multimodal",
+        "training"
+      ],
+      "metadata": {
+        "type": "release",
+        "repo": "huggingface/transformers",
+        "stars": 138000
+      },
+      "id": "051e5ef34bc1",
+      "fetchedAt": "2026-03-30T14:41:18.013Z"
+    }
+  ]
+}

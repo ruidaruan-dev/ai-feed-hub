@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2026-03-30",
+    "itemCount": 8,
+    "sources": {
+      "twitter": 3,
+      "youtube": 2,
+      "podcast": 1,
+      "github": 2
+    }
+  },
+  {
+    "date": "2026-03-29",
+    "itemCount": 8,
+    "sources": {
+      "twitter": 3,
+      "youtube": 2,
+      "podcast": 1,
+      "github": 2
+    }
+  },
+  {
+    "date": "2026-03-28",
+    "itemCount": 3,
+    "sources": {
+      "twitter": 0,
+      "youtube": 1,
+      "podcast": 1,
+      "github": 1
+    }
+  }
+]

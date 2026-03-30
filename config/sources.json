@@ -1,0 +1,54 @@
+{
+  "twitter": {
+    "rsshubBaseUrls": [
+      "https://rsshub.app",
+      "https://rsshub.rssforever.com",
+      "https://rsshub.feeded.xyz"
+    ],
+    "accounts": [
+      { "handle": "kaborogevsky", "name": "Andrej Karpathy", "priority": "high" },
+      { "handle": "ylecun", "name": "Yann LeCun", "priority": "high" },
+      { "handle": "AndrewYNg", "name": "Andrew Ng", "priority": "high" },
+      { "handle": "jimfan", "name": "Jim Fan", "priority": "high" },
+      { "handle": "ClementDelworry", "name": "Clement Delangue", "priority": "normal" },
+      { "handle": "_jasonwei", "name": "Jason Wei", "priority": "normal" },
+      { "handle": "swyx", "name": "swyx", "priority": "normal" },
+      { "handle": "DrJimFan", "name": "DrJimFan", "priority": "high" },
+      { "handle": "emaborovskiy", "name": "Emad Mostaque", "priority": "normal" },
+      { "handle": "sama", "name": "Sam Altman", "priority": "high" }
+    ]
+  },
+  "youtube": {
+    "channels": [
+      { "channelId": "UCbfYPyITQ-7l4upoX8nvctg", "name": "Two Minute Papers", "priority": "high" },
+      { "channelId": "UCZHmQk67mSJgfCCTn7xBfew", "name": "Yannic Kilcher", "priority": "high" },
+      { "channelId": "UCnOL2j2mU1O6XfHb6yCfMhg", "name": "AI Explained", "priority": "high" },
+      { "channelId": "UCLkAepWjdylmXSltofFvsYQ", "name": "BYCLOUD", "priority": "normal" },
+      { "channelId": "UCsBjURrPoezykLs9EqgamOA", "name": "Fireship", "priority": "normal" },
+      { "channelId": "UCWN3xxRkmTPphYm3Efxe0OQ", "name": "Matthew Berman", "priority": "high" }
+    ]
+  },
+  "podcasts": {
+    "feeds": [
+      { "url": "https://lexfridman.com/feed/podcast/", "name": "Lex Fridman Podcast", "priority": "high" },
+      { "url": "https://feeds.buzzsprout.com/2004484.rss", "name": "Latent Space", "priority": "high" },
+      { "url": "https://changelog.com/practicalai/feed", "name": "Practical AI", "priority": "normal" },
+      { "url": "https://feeds.soundcloud.com/users/soundcloud:users:267390417/sounds.rss", "name": "The AI Podcast (NVIDIA)", "priority": "normal" },
+      { "url": "https://feeds.feedburner.com/GradientDissent", "name": "Gradient Dissent (W&B)", "priority": "normal" }
+    ]
+  },
+  "github": {
+    "trackedRepos": [
+      { "repo": "langchain-ai/langchain", "trackReleases": true },
+      { "repo": "ollama/ollama", "trackReleases": true },
+      { "repo": "open-webui/open-webui", "trackReleases": true },
+      { "repo": "ggml-org/llama.cpp", "trackReleases": true },
+      { "repo": "huggingface/transformers", "trackReleases": true },
+      { "repo": "vllm-project/vllm", "trackReleases": true },
+      { "repo": "langgenius/dify", "trackReleases": true },
+      { "repo": "microsoft/autogen", "trackReleases": true }
+    ],
+    "trendingLanguages": ["python", "typescript"],
+    "searchTopics": ["llm", "ai-agent", "rag", "diffusion", "machine-learning"]
+  }
+}
